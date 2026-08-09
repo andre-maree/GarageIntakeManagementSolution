@@ -5,5 +5,4 @@
   </Folder>
   <Project Path="GarageIntake.Api/GarageIntake.Api.csproj" />
   <Project Path="GarageIntake.AppHost/GarageIntake.AppHost.csproj" />
-  <Project Path="GarageIntake.ServiceDefaults/GarageIntake.ServiceDefaults.csproj" />
 </Solution>
