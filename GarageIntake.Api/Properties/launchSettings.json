@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "GarageIntake.Api": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7076",
+      "launchBrowser": false
+    }
+  }
+}

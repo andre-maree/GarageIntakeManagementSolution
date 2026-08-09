@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GarageIntake.ServiceDefaults/GarageIntake.ServiceDefaults.csproj" />
+  <Project Path="GarageIntake.Api/GarageIntake.Api.csproj" />
+  <Project Path="GarageIntake.AppHost/GarageIntake.AppHost.csproj" />
+</Solution>

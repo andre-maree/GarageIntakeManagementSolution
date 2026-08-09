@@ -1,0 +1,18 @@
+{
+    "version": "2.0",
+    "telemetryMode": "OpenTelemetry",
+    "extensions": {
+        "http": {
+            "routePrefix": "api"
+        }
+    },
+    "cors": {
+        "allowedOrigins": [
+            "http://localhost:3000",
+            "https://localhost:3000",
+            "http://localhost:*",
+            "https://localhost:*"
+        ],
+        "supportCredentials": false
+    }
+}
