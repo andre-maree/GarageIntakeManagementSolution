@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { DiagnoseResult } from '@/types/diagnose';
 
 const URGENCY_STYLES: Record<DiagnoseResult['urgency_level'], string> = {
@@ -17,6 +17,10 @@ interface ReviewCardProps {
 export default function ReviewCard({ result }: ReviewCardProps) {
   const [draft, setDraft] = useState<DiagnoseResult>(result);
   const [toastVisible, setToastVisible] = useState(false);
+
+  useEffect(() => {
+    setDraft(result);
+  }, [result]);
 
   const handleApprove = () => {
     setToastVisible(true);
