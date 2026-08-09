@@ -128,10 +128,51 @@ or F5 on that project) at the URL set in `NEXT_PUBLIC_BACKEND_URL`.
 
 ## Configuration
 
-The Gemini API key is stored in `GarageIntake.Api/local.settings.json` under
-`GeminiApiKey`. The backend reads it via `IConfiguration` and sends it to Gemini
-using the `X-goog-api-key` header. Rotate this key for any real deployment and
-never commit production secrets.
+Your Gemini AI API key must be added as a parameter in the running Aspire
+dashboard. When you start the **GarageIntake.AppHost**, the Aspire dashboard
+prompts for the `GeminiApiKey` parameter (defined in `AppHost.cs`); enter your
+key there and Aspire injects it into the backend as the `GeminiApiKey`
+environment variable. The backend reads it via `IConfiguration` and sends it to
+Gemini using the `X-goog-api-key` header.
+
+To avoid re-entering the key on every run, you can persist it in the AppHost's
+user secrets:
+
+```bash
+cd GarageIntake.AppHost
+dotnet user-secrets set "Parameters:GeminiApiKey" "YOUR_GEMINI_API_KEY"
+```
+
+When running the Functions project standalone (without Aspire), the key is read
+from `GarageIntake.Api/local.settings.json` under `GeminiApiKey` instead.
+
+Rotate this key for any real deployment and never commit production secrets.
+
+---
+
+## Getting a Google AI (Gemini) API Key
+
+The backend uses the **Google Gemini** API through Google AI Studio. To obtain a
+key:
+
+1. Go to **[Google AI Studio](https://aistudio.google.com/)** and sign in with a
+   Google account.
+2. Click **Get API key** (or open
+   **[https://aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)**).
+3. Click **Create API key** and choose (or create) a Google Cloud project when
+   prompted.
+4. Copy the generated key — this is the value used for the `GeminiApiKey`
+   parameter above.
+
+The API endpoint the backend calls is:
+
+```
+https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent
+```
+
+The key is sent in the `X-goog-api-key` request header. Keep the key private,
+apply usage restrictions in the Google Cloud console where possible, and be
+aware that free-tier keys are subject to rate limits.
 
 ---
 
