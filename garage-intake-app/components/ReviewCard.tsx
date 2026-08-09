@@ -69,7 +69,7 @@ export default function ReviewCard({ result }: ReviewCardProps) {
             rows={3}
             value={draft.primary_issue}
             onChange={(e) => set('primary_issue', e.target.value)}
-            className="w-full p-2 border border-gray-300 rounded-lg text-sm resize-none focus:outline-none focus:ring-2 focus:ring-blue-400"
+            className="w-full p-2 border border-gray-300 rounded-lg text-sm text-gray-800 bg-white resize-none focus:outline-none focus:ring-2 focus:ring-blue-400"
           />
         </Field>
 
@@ -77,7 +77,7 @@ export default function ReviewCard({ result }: ReviewCardProps) {
           <input
             value={draft.category}
             onChange={(e) => set('category', e.target.value)}
-            className="w-full p-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+            className="w-full p-2 border border-gray-300 rounded-lg text-sm text-gray-800 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400"
           />
         </Field>
 
@@ -85,7 +85,7 @@ export default function ReviewCard({ result }: ReviewCardProps) {
           <input
             value={draft.recommended_specialist}
             onChange={(e) => set('recommended_specialist', e.target.value)}
-            className="w-full p-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+            className="w-full p-2 border border-gray-300 rounded-lg text-sm text-gray-800 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400"
           />
         </Field>
 
@@ -93,7 +93,7 @@ export default function ReviewCard({ result }: ReviewCardProps) {
           <input
             value={draft.customer_timeline}
             onChange={(e) => set('customer_timeline', e.target.value)}
-            className="w-full p-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+            className="w-full p-2 border border-gray-300 rounded-lg text-sm text-gray-800 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400"
           />
         </Field>
 
@@ -103,7 +103,7 @@ export default function ReviewCard({ result }: ReviewCardProps) {
             min={1}
             value={draft.estimated_hours}
             onChange={(e) => set('estimated_hours', parseInt(e.target.value, 10) || 1)}
-            className="w-32 p-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+            className="w-32 p-2 border border-gray-300 rounded-lg text-sm text-gray-800 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400"
           />
         </Field>
       </div>
