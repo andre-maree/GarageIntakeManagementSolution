@@ -1,5 +1,9 @@
 <Solution>
-  <Project Path="GarageIntake.ServiceDefaults/GarageIntake.ServiceDefaults.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path="Docs/claude_planning_prompt.md" />
+    <File Path="Docs/ExecutionPlan.md" />
+  </Folder>
   <Project Path="GarageIntake.Api/GarageIntake.Api.csproj" />
   <Project Path="GarageIntake.AppHost/GarageIntake.AppHost.csproj" />
+  <Project Path="GarageIntake.ServiceDefaults/GarageIntake.ServiceDefaults.csproj" />
 </Solution>
