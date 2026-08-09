@@ -36,7 +36,7 @@ The application is a full-stack solution orchestrated with **.NET Aspire**:
                                                      v
                                        +---------------------------+
                                        |  Google Gemini API         |
-                                       |  gemini-2.5-flash          |
+                                       |  gemini-flash-latest       |
                                        |  (strict JSON schema)      |
                                        +---------------------------+
 ```
@@ -115,13 +115,14 @@ Aspire automatically:
 
 ```bash
 cd garage-intake-app
-cp .env.local.example .env.local   # then set NEXT_PUBLIC_BACKEND_URL
 npm install
+# Point the frontend at your running backend (default: http://localhost:7071)
+$env:NEXT_PUBLIC_BACKEND_URL = "http://localhost:7071"   # PowerShell
 npm run dev
 ```
 
 The backend must be running separately (e.g. `func start` in `GarageIntake.Api`
-or F5 on that project) at the URL configured in `.env.local`.
+or F5 on that project) at the URL set in `NEXT_PUBLIC_BACKEND_URL`.
 
 ---
 
